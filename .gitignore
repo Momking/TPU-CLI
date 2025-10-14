@@ -1,0 +1,45 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.tmp
+.env
+venv/
+.env/
+.venv/
+
+# === Verilator / Hardware simulation ===
+obj_dir/
+*.vcd
+*.fst
+*.out
+*.vvp
+*.vpi
+*.d
+*.o
+
+# === C/C++ Build artifacts ===
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.dSYM/
+*.swp
+
+# === Editor / OS files ===
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+
